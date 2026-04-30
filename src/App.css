@@ -1,0 +1,48 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 24px 56px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+}
+
+.app h1 {
+  margin-bottom: 24px;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.app button {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #1f2937;
+  cursor: pointer;
+}
+
+.app button:hover {
+  background: #0a5cad;
+}
+
+.app input[type='checkbox'] {
+  accent-color: #2f855a;
+}
+
+.base-resources {
+  margin-top: 32px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #1f2937;
+}
+
+.base-resources h2 {
+  margin-bottom: 12px;
+  font-size: 1.125rem;
+}
+
+.base-resources ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.7;
+}
